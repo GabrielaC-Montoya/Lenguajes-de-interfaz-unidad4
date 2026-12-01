@@ -37,7 +37,4 @@ Haz clic en cualquiera de los archivos para ir directamente a su código fuente:
 
 ---
 
-## Entorno de Desarrollo y Ejecución
-* **IDE:** Visual Studio 2022
-* **Ensamblador:** Microsoft Macro Assembler (MASM 32-bit)
-* **Librerías:** `Irvine32.inc` / `kernel32.lib`
+
